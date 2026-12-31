@@ -7,45 +7,26 @@
   <a href="mailto:swapnilphad11@gmail.com"><img src="https://img.shields.io/badge/Email-Hire_me-6DB33F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-## ⚡ Recruiter snapshot
+<p align="center"><b>Java Developer Intern @ Cravita Technologies, Pune</b> · B.E. Computer Science, 2027<br/>Open to entry-level Java Backend Developer roles</p>
 
-| | |
-|---|---|
-| 💼 **Now** | Java Developer Intern, Cravita Technologies, Pune (Sep 2026 – Present) |
-| 🎓 **Education** | B.E. Computer Science, N H College of Engineering (2027) |
-| 🧩 **Strengths** | REST APIs · JWT security · Layered architecture · JPA/Hibernate |
-| 🎯 **Looking for** | Entry-level Java Backend Developer role |
+## 💼 Experience
+
+<img src="internship.svg" width="100%" alt="Java Developer Intern at Cravita Technologies India Pvt. Ltd., Pune, Sep 2026 to present" />
+
+- Developing backend applications in Java and Spring Boot using a layered architecture
+- Building and testing REST APIs for application functionality and data management
+- Integrating MySQL with Spring Data JPA and Hibernate
+- Debugging issues and collaborating with the team through Git and GitHub
 
 ## 🚀 Featured projects
 
-### 🏋️ [Fitness Tracker Backend API](https://github.com/Swapnil-77/Fitness-Monolith)
-**7 REST endpoints** · JWT + BCrypt security · Swagger docs · Dockerfile
+<a href="https://github.com/Swapnil-77/Fitness-Monolith"><img src="fitness.svg" width="100%" alt="Fitness Tracker Backend API, 7 REST endpoints" /></a>
 
-How a protected request flows through it:
-
-```mermaid
-flowchart LR
-    A([Client]) --> B[JWT Filter] --> C[Controller] --> D[Service] --> E[Repository] --> F[(MySQL)]
-```
-
-### 🏏 [Cricbuzz Cricket Dashboard](https://github.com/Swapnil-77/Crickbuzz-Backend)
-**17 REST endpoints** · Pagination and filtering · Database indexes · Automatic match results
-
-```mermaid
-flowchart LR
-    U([UPCOMING]) --> L([LIVE: score updates]) --> C([COMPLETED: result calculated])
-```
-
-### 🚆 [Train Booking Backend](https://github.com/Swapnil-77/Train-App-Backend)
-Train search · Schedule management · Ticket booking and cancellation
+<a href="https://github.com/Swapnil-77/Crickbuzz-Backend"><img src="cricbuzz.svg" width="100%" alt="Cricbuzz Cricket Dashboard, 17 REST endpoints" /></a>
 
 ## 🛠️ Tech stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,maven,git,github,postman,idea,html,css,js&perline=6" alt="Java, Spring, Hibernate, MySQL, Maven, Git, GitHub, Postman, IntelliJ IDEA, HTML, CSS, JavaScript" />
-</p>
-
-<p align="center"><b>Also:</b> C · Spring Security · JDBC · JUnit · MockMvc · Swagger/OpenAPI</p>
+<img src="stack.svg" width="100%" alt="Java 21, Spring Boot, Spring Security, JWT, MySQL, JPA, Hibernate, JUnit, MockMvc, Git, Maven" />
 
 ## 🌱 Currently leveling up
 

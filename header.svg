@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Swapnil Phad, Java Backend Developer">
+<style>.l{animation:in .5s ease-out both}@keyframes in{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}.d{animation:p 1.6s ease-in-out infinite}@keyframes p{50%{opacity:.25}}</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#6db33f"/><stop offset="1" stop-color="#39c5cf"/></linearGradient></defs>
+<rect width="900" height="320" rx="16" fill="#0d1117"/><rect x=".5" y=".5" width="899" height="319" rx="16" fill="none" stroke="#30363d"/>
+<text x="40" y="105" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="46" fill="#f0f6fc" font-weight="700">Swapnil Phad</text>
+<text x="40" y="145" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" fill="#6db33f" font-weight="600">Java Backend Developer</text>
+<rect x="40" y="164" width="72" height="4" rx="2" fill="url(#g)"/>
+<text x="40" y="204" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#c9d1d9" >Building secure REST APIs with</text>
+<text x="40" y="229" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#c9d1d9" >Spring Boot and MySQL.</text>
+<circle class="d" cx="47" cy="272" r="6" fill="#3fb950"/>
+<text x="63" y="277" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#8b949e" >Open to entry-level roles</text>
+<rect x="430" y="24" width="446" height="272" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="450" y="54" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#c9d1d9" >GET /api/developer</text>
+<text x="856" y="54" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#3fb950" text-anchor="end" font-weight="700">200 OK</text>
+<path d="M430 70H876" stroke="#30363d"/>
+<g class="l" style="animation-delay:0.3s"><text x="450" y="98" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#c9d1d9" xml:space="preserve"><tspan fill="#8b949e">{</tspan></text></g>
+<g class="l" style="animation-delay:0.55s"><text x="450" y="123" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#c9d1d9" xml:space="preserve">  <tspan fill="#7ee787">"role"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#a5d6ff">"Java Developer Intern"</tspan></text></g>
+<g class="l" style="animation-delay:0.8s"><text x="450" y="148" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#c9d1d9" xml:space="preserve">  <tspan fill="#7ee787">"stack"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#a5d6ff">"Java 21, Spring Boot"</tspan></text></g>
+<g class="l" style="animation-delay:1.05s"><text x="450" y="173" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#c9d1d9" xml:space="preserve">  <tspan fill="#7ee787">"security"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#a5d6ff">"Spring Security, JWT"</tspan></text></g>
+<g class="l" style="animation-delay:1.3s"><text x="450" y="198" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#c9d1d9" xml:space="preserve">  <tspan fill="#7ee787">"database"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#a5d6ff">"MySQL, JPA"</tspan></text></g>
+<g class="l" style="animation-delay:1.55s"><text x="450" y="223" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#c9d1d9" xml:space="preserve">  <tspan fill="#7ee787">"graduating"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#ffa657">2027</tspan></text></g>
+<g class="l" style="animation-delay:1.8s"><text x="450" y="248" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#c9d1d9" xml:space="preserve">  <tspan fill="#7ee787">"openToWork"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#ffa657">true</tspan></text></g>
+<g class="l" style="animation-delay:2.05s"><text x="450" y="273" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#c9d1d9" xml:space="preserve"><tspan fill="#8b949e">}</tspan></text></g>
+</svg>
